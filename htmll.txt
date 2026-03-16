@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me - Rodina</title>
+</head>
+
+<body>
+
+    <h1>About Me</h1>
+
+    <h2>Hello! My name is Rodina</h2>
+
+    <p>
+        My name is Rodina. I am a student. I like swimming.
+    </p>
+
+    <h3>My Hobbies</h3>
+    <ul>
+        <li>Swimming</li>
+        <li>Reading</li>
+        <li>Learning programming</li>
+    </ul>
+
+</body>
+</html>
